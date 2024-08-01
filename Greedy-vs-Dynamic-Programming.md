@@ -1,4 +1,4 @@
-MIT Introduction algorithm (2015) Lecture 12
+MIT Introduction algorithm (2015) Lecture 12 by Erik Demaine
 
 ## Greedy Algorithm Choice
 Eating largest cookies actually good thing to do when
