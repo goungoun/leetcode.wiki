@@ -1,6 +1,6 @@
 ## Dynamic Programming Choice
 1. Optimal substructure: optimal solutions to a problem incorporate optimal solutions to related subproblem, which you may solve independently
-2. Overlapping subproblems : Memoization 
+2. **Overlapping** subproblems : Memoization 
 
 Applications:
 Searching for an optimization problem among many possible solutions.  
