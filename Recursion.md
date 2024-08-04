@@ -8,6 +8,11 @@ fib(n)= fib(n-2) + fib(n-1)
 climb(n) = climb(n-2) + climb(n-1) # curr = pprv + prv
 ```
 
+Rod Cutting
+```python
+rodcut(n, p) = max(r, p[i] + rodcut(n - i, p))
+```
+
 ## Cache
 
 ## Tail Recursion
