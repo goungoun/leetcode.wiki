@@ -1,6 +1,7 @@
 ## Leetcode BFS problem
-637. Average of Levels in Binary Tree
-102. Binary Tree Level Order Traversal
+637. Average of **Levels** in Binary Tree
+102. Binary Tree **Level** Order Traversal
+
 
 ## BFS Applications
 - Web crawling
