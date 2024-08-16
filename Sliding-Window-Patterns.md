@@ -1,0 +1,1 @@
+https://leetcode.com/discuss/interview-question/5622545/sliding-winodow-technique-patterns
