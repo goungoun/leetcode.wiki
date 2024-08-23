@@ -1,9 +1,10 @@
 ## Leetcode BFS problem
 637. Average of **Levels** in Binary Tree
 102. Binary Tree **Level** Order Traversal
-
+433. Minimum Genetic Mutation (=shortest path)
 
 ## BFS Applications
+- Shortest path (no weight)
 - Web crawling
 - Social Networking
 - Garbage collection
