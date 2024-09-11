@@ -1,4 +1,5 @@
 ## Subsets (Powerset) - Exists Or not
+[78. Subsets](https://leetcode.com/problems/subsets/)
 ```python
 """
 nums = [1,2,3]
@@ -17,10 +18,9 @@ def dfs(i):
     tmp.pop() # Or not
     dfs(i+1)  
 ```
-https://leetcode.com/problems/subsets
 
 ## Permutations - Something different
-https://leetcode.com/problems/permutations
+[46. Permutations](https://leetcode.com/problems/permutations/)
 ```python
 """
 * array nums of distinct integers
@@ -45,7 +45,7 @@ def dfs():
 ```
 
 ## Combinations - Something different and remove duplicate
-https://leetcode.com/problems/combinations
+[77. Combinations](https://leetcode.com/problems/combinations/)
 ```python
 """
 Approach: 
