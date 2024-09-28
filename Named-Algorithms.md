@@ -12,4 +12,4 @@
 
 ### Bellman-Ford algorithm
 
-### Merge Sort (by von Neumann)
+### Merge Sort (by John von Neumann)
