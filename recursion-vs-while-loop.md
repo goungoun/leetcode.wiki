@@ -9,7 +9,7 @@ Solution: https://github.com/goungoun/leetcode/blob/main/Tree/symetric_tree.py
 But, in some cases, Top-down approach performs better because it solves related problems without solving everything like the bottom up approach.
 
 For example, C(5,4) 
-
+~~~
 i) bottom up
 1
 1 1
@@ -25,6 +25,7 @@ ii) Top Down
 - - 3 1
 - - - 4 1
 - - - - 5 -
+~~~
 
 ref: Dynamic Programming by Meenakshi
 
